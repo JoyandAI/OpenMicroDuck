@@ -1,13 +1,17 @@
 # OpenMicroDuck 结构说明
 
-> 优化结构版本：**v0.1**
+> 优化结构版本：**v2**
 
 本仓库内的结构经过修改以适配舵机 **HD1910**，与之结构相同的还有 **HL2909** 舵机。同时优化了部分结构，让它更适合 3D 打印、也更加稳定。
+
+[优化内容 V2](#优化内容-v2)
+
+[优化内容 V1](#优化内容-v1)
 
 ## 打印与装配
 
 - 使用 Bambu Studio 直接打印已经摆盘好的 `cad/openmicroduck.3mf` 即可。
-- 装配参考文件：`cad/openmicroduck-assembly-opt.stl`。
+- 装配参考文件：`cad/openmicroduck-assembly-opt.stl`。·
 - 散件文件：`cad/psrts`。
 - BOM 表（含结构件与电器件）：[bom.md](bom.md)
 
@@ -19,7 +23,44 @@ MicroDuck 上使用的舵机大部分要拆掉副舵盘来安装，且使用 XL3
 
 XL330 在拆掉副舵盘后是**凹下去**的，而 HD1910 是**突起的**——本仓库大部分结构变化主要由这一点引起。
 
-## 优化内容
+
+## 优化内容 V2
+
+1. 增加到14个轴承，详见[bom.md](bom.md)
+1. 所有拧到舵盘的螺丝都改成M2x5。
+
+### 头部
+
+1. 添加风扇散热孔，增加2006小风扇安装位。
+![](assets/structure/top-head-opt.png)
+
+1. 摄像机横置。
+![](assets/structure/face-v2.png)
+
+1. 添加3225扬声器固定位置.
+![](assets/structure/motion_support_v2.png)
+
+### 脖子
+
+加厚，并增加理线槽。
+
+![](assets/structure/neck-opt.png)
+
+### 身体
+
+1. upper_leg_rigidity_plate改钣金结构,1mm厚。
+1. trunk_base改钣金结构,1mm厚。
+1. 电池背板改成夹住trunk_base板结构（官方原设计）。
+![](assets/structure/base-v2.png)
+1. yaw2roll增强。
+![](assets/structure/hip-yaw-v2.png)
+
+### 脚
+
+脚底改脚贴结构，30mm宽度，1mm厚度，采购、安装方便。
+![](assets/structure/foot-opt.png)
+
+## 优化内容 V1
 
 ### 头部
 
@@ -33,26 +74,6 @@ XL330 在拆掉副舵盘后是**凹下去**的，而 HD1910 是**突起的**—�
 
 ![](assets/structure/jaw-opt.png)
 
-### 脖子
-
-加厚脖子连接件。原版仅 1 mm 厚，3D 打印风险较高。
-
-![](assets/structure/neck-opt.png)
-
-### 躯干
-
-**优化前**：`trunk_base` 结构薄弱，不利于 3D 打印，且舵机只有 2 个孔固定，更加脆弱。
-
-![](assets/structure/trunk-org.png)
-
-**优化后**：
-
-- 增厚 `trunk_base`；
-- 每个舵机都有 3 个孔固定；
-- 优化 `power_support` 固定方式，以舵机为基准固定；
-- 修改陀螺仪固定孔，兼容 LSM6DSX 陀螺仪。
-
-![](assets/structure/trunk-opt.png)![](assets/structure/trunk-opt1.png)![](assets/structure/trunk-opt2.png)
 
 ### 胯部
 
@@ -67,17 +88,18 @@ XL330 在拆掉副舵盘后是**凹下去**的，而 HD1910 是**突起的**—�
 
 ![](assets/structure/yaw-opt1.png)![](assets/structure/yaw-opt3.png)
 
-### 腿部
+### 电池仓
 
-- **upper_leg**：
-  - 加厚了 `upper_leg_rigidity_plate`；
-  - 修改 `upper_leg` 使其兼容 HD1910：去掉两个定位柱，让线路更好走、更容易安装。
 
-![](assets/structure/upper-leg-rigidity-plate-opt.png)![](assets/structure/upperleg-opt.png)
+更新电池支架[power_support_battery_opt](/cad/parts/power_support_battery_opt.stl),兼容两种电池夹；
+**需要同步更换左右壳才能安装新版电池支架**[left_shell_battery_opt](/cad/parts/left_shell_battery_opt.stl)、[right_shell_battery_opt](/cad/parts/right_shell_battery_opt.stl)
 
-- **leg**：优化使其兼容 HD1910。
+![](/docs/assets/structure/power-support-battery-opt.png)
 
-![](assets/structure/leg-org.png)![](assets/structure/leg-opt.png)
+
+- 18650电池仓[battery_holder_18650](/cad/parts/V2/battery_holder_18650.stl)
+
+- 21700电池仓[battery_holder_21700](/cad/parts/V2/battery_holder_21700.stl)
 
 ### 脚（ankle）
 
@@ -94,3 +116,17 @@ XL330 在拆掉副舵盘后是**凹下去**的，而 HD1910 是**突起的**—�
   3. 通过 foot 限位卡扣，极大缩小轴承松脱风险。
 
 ![](assets/structure/ankle-opt.png)![](assets/structure/ankle-opt2.png)
+
+### 轮滑（ankle）
+
+**优化前**：原版roller blade适配的是另一板ankle，不适配这一版。轮胎安装到轮毂的难度较大，轮毂安装到roller blade也很大，几乎装不进去。
+
+![](assets/structure/roller-blade.png)
+
+**优化后**：
+
+- 适配现有ankle结构；
+- 轮毂更好安装到roller blade上；
+- 轮胎相较原版好安装一点。
+
+![](assets/structure/roller-blade-opt.png)
