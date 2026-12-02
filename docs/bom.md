@@ -24,79 +24,79 @@
 | 主控 | Radxa ZERO 3W | RK3566，2GB RAM，带 WiFi，无 eMMC，带排针版 | 1 | 系统装在 MicroSD 上 |
 | SD卡 | MicroSD / TF 卡 | 64GB，A2 | 1 | 无 eMMC 时必需 |
 | 摄像头模组 | IMX219 | MIPI FPC 排线，500 万像素 | 1 | CSI 接口 |
-| 麦克风 | — | — | — | 料号未定 |
-| 扬声器 | — | — | — | 料号未定 |
+| 麦克风 | 6mm麦克风 | MX1.25端子线 | — | 使用HAT板上麦克风效果更好 |
+| 扬声器 | 3525腔体 | 尺寸：32x25x6.8mm，4Ω3W，MX1.25端子线 | 1 |  |
+| 扇热风扇 | 2006扇热风扇 | 尺寸20x20x6.5mm，PH2.0端子，10cm线长 | 1 |  |
+
+### 其他
+
+| 名称 | 型号 | 规格 | 数量 | 备注 |
+|------|------|------|------|------|
+| 铝散热片 | 15x15x3mm，带背胶 | 铝合金 | 1 | - |
+| 铝散热片 | 9x9x3mm，带背胶 | 铝合金 | 1 | - |
+| 铝散热片 | 7x7x3mm，带背胶 | 铝合金 | 1 | - |
+| 贴材 | PI耐高温胶 | 尺寸：25x65(-0+1)mm | 2 | **摄像机与主控键绝缘&主控与HAT间绝缘** |
 
 ### 紧固五金件
 
 | 器件           | 规格                          | 数量 | 备注                     |
 | -------------- | ----------------------------- | ---- | ------------------------ |
-| M2自攻螺丝     | M2×5 十字平尾自攻螺丝，黑色   | 56   | 锁大部分                 |
-| M2自攻螺丝     | M2×6 十字平尾自攻螺丝，黑色   | 14   | 锁小部分舵盘和脚         |
-| M2自攻螺丝     | M2×8 十字平尾自攻螺丝，黑色   | 46   | 锁舵机/可换M2x6                   |
-| M2.5自攻螺丝   | M2.5×6 十字平尾自攻螺丝，黑色 | 11   | 头部内结构固定           |
+| M2自攻螺丝     | 盘头M2x5平尾自攻螺丝，加硬，黑色，8.8级   | 81   | 锁舵盘                 |
+| M2自攻螺丝     | 盘头M2x8平尾自攻螺丝，加硬，黑色，8.8级   | 49   | 锁舵机                   |
+| M2.5自攻螺丝   | 盘头M2.5x6平尾自攻螺丝，加硬，黑色，8.8级 | 11   | 头部内结构固定/可换M2.3           |
+| M2自攻螺丝   | 盘头M2x12平尾自攻螺丝，加硬，黑色，8.8级 | 4   | **仅轮滑用**|
 | M2扁头自攻螺丝 | -                             | 4    | 舵机自带，不需要另外购买 |
-| 6700K轴承 | 10 × 15 × 3 mm | 3 | — |
-| ET2216轴承 | 16 × 22 × 4 mm | 1 | — |
+| 10x15x3轴承 | 10 × 15 × 3 mm | 3 | — |
+| 16x22x4轴承 | 16 × 22 × 4 mm | 11 | — |
+| 6x8x3轴承 | 6 × 8 × 3 mm | 8 | **仅轮滑用** |
 
 ### 结构件
 
-3D打印，推荐PLA材料，脚垫可以尝试 TPU-95。
+V2版3D打印，推荐PLA材料，脚垫可以尝试 TPU-95，已带18650和21700电池快拆支架。
 
-| 部件                      | 数量 | 备注 |
-| ------------------------- | ---- | ------- |
-| ankle_left                | 1    | -    |
-| ankle_right               | 1    | -    |
-| banana_pcb_locker         | 1    | -    |
-| bottom_head_shell         | 1    | -    |
-| face_part                 | 1    | -    |
-| foot_left                 | 1    | -    |
-| foot_right                | 1    | -    |
-| hip_l                     | 1    | -    |
-| hip_l1                    | 1    | -    |
-| jaw                       | 1    | -    |
-| jaw_soft                  | 1    | -    |
-| left_shell                | 1    | -    |
-| leg                       | 1    | -    |
-| leg2                      | 1    | -    |
-| motor_support             | 1    | -    |
-| neck                      | 1    | -    |
-| neck1                     | 1    | -    |
-| neck_pitch                | 1    | -    |
-| noenoeil                  | 1    | -    |
-| power_support             | 1    | -    |
-| right_shell               | 1    | -    |
-| soft_mouth_top            | 1    | -    |
-| sole_left                 | 1    | -    |
-| sole_right                | 1    | -    |
-| top_head_shell            | 1    | -    |
-| trunk_base                | 1    | -    |
-| upper_leg_left            | 1    | -    |
-| upper_leg_right           | 1    | -    |
-| upper_leg_rigidity_plate  | 1    | -    |
-| upper_leg_rigidity_plate1 | 1    | -    |
-| yaw2roll                  | 1    | -    |
-| yaw2roll1                 | 1    | -    |
-| yaw_roll_motion           | 1    | -    |
+| 部件 | 材料/规格 | 数量 | 模型文件 |
+| --- | --- | --- | --- |
+| top_head_shell | 3D打印PLA | 1 | [STL](/cad/parts/V2/top_head_shell.stl) |
+| bottom_head_shell | 3D打印PLA | 1 | [STL](/cad/parts/V2/bottom_head_shell.stl) |
+| face_part | 3D打印PLA | 1 | [STL](/cad/parts/V2/face_part.stl) |
+| noenoeil | 3D打印PLA | 1 | [STL](/cad/parts/V2/noenoeil.stl) |
+| jaw | 3D打印PLA | 1 | [STL](/cad/parts/V2/jaw.stl) |
+| jaw_soft | **3D打印TPU** | 1 | [STL](/cad/parts/V2/jaw_soft.stl) |
+| soft_mouth_top | **3D打印TPU** | 1 | [STL](/cad/parts/V2/soft_mouth_top.stl) |
+| motor_support | 3D打印PLA | 1 | [STL](/cad/parts/V2/motor_support.stl) |
+| yaw_roll_motion | 3D打印PLA | 1 | [STL](/cad/parts/V2/yaw_roll_motion.stl) |
+| neck_pitch | 3D打印PLA | 1 | [STL](/cad/parts/V2/neck_pitch.stl) |
+| neck | 3D打印PLA | 2 | [STL](/cad/parts/V2/neck.stl) |
+| left_shell | 3D打印PLA | 1 | [STL](/cad/parts/V2/left_shell.stl) |
+| right_shell | 3D打印PLA | 1 | [STL](/cad/parts/V2/right_shell.stl) |
+| yaw2roll | 3D打印PLA | 2 | [STL](/cad/parts/V2/yaw2roll.stl) |
+| hip | 3D打印PLA | 2 | [STL](/cad/parts/V2/hip.stl) |
+| upper_leg_right | 3D打印PLA | 1 | [STL](/cad/parts/V2/upper_leg_right.stl) |
+| upper_leg_left | 3D打印PLA | 1 | [STL](/cad/parts/V2/upper_leg_left.stl) |
+| leg | 3D打印PLA | 2 | [STL](/cad/parts/V2/leg.stl) |
+| power_support_battery | 3D打印PLA | 1 | [STL](/cad/parts/V2/power_support_battery.stl) |
+| battery_holder_18650 | 3D打印PLA | 1 | [STL](/cad/parts/V2/battery_holder_18650.stl) |
+| battery_holder_21700 | 3D打印PLA | 1 | [STL](/cad/parts/V2/battery_holder_21700.stl) |
+| ankle_left | 3D打印PLA | 1 | [STL](/cad/parts/V2/ankle_left.stl) |
+| ankle_right | 3D打印PLA | 1 | [STL](/cad/parts/V2/ankle_right.stl) |
+| foot_left | 3D打印PLA | 1 | [STL](/cad/parts/V2/foot_left.stl) |
+| foot_right | 3D打印PLA | 1 | [STL](/cad/parts/V2/foot_right.stl) |
+| sole_left | 3D打印PLA | 1 | [STL](/cad/parts/V2/sole_left.stl) |
+| sole_right | 3D打印PLA | 1 | [STL](/cad/parts/V2/sole_right.stl) |
+| 脚垫片 | 1mm厚防滑胶片，带背胶，30mm宽度，87+-1mm长，带防滑纹，硅胶或其他防滑材料 | 2 |
+| trunk_base | 铝合金，白色，钣金，1mm | 1 | [DWG](/cad/parts/V2/metal/trunk_base_metal.dwg) |
+| upper_leg_rigidity_plate | 铝合金，白色，钣金，1mm | 2 | [DWG](/cad/parts/V2/metal/upper_leg_rigidity_plate.dwg) |
 
 
-**电池优化部件**
-
-| 部件                      | 数量 | 备注 |
-| ------------------------- | ---- | ------- |
-| power_support_battery_opt | 1    | 18650和21700通用    |
-| left_shell_battery_opt | 1    |用电池仓需搭配优化后的左右壳   |
-| right_shell_battery_opt | 1    |用电池仓需搭配优化后的左右壳|
-| battery_holder_18650      | 1    | -    |
-| battery_holder_21700      | 1    | -    |
 
 **轮滑优化件**
 
-| 部件                      | 数量 | 备注 |
-| ------------------------- | ---- | ------- |
-| roller blade | 2    | 左右通用    |
-| rim      | 4    | -    |
-| tire      | 4    | -    |
+| 部件 | 材料/规格 | 数量 | 备注 | 模型文件 |
+| --- | --- | --- | --- | --- |
+| roller blade | 3D打印PLA | 2 | 左右通用 | [STL](/cad/parts/roller/roller%20blade.stl) |
+| rim | 3D打印PLA | 4 | - | [STL](/cad/parts/roller/rim.stl) |
+| tire | 3D打印PLA | 4 | - | [STL](/cad/parts/roller/tire.stl) |
+
 
 ---
 
